@@ -29,7 +29,9 @@ const puppeteer = require('puppeteer');
     if (!argv.search) { console.log("Please pass a search term with --search=thingtosearch");
         process.exit(0); }
     // Setup the browser
-    const browser = await puppeteer.launch({ args: ['--no-sandbox', '--disable-setuid-sandbox'], headless: false });
+    // Headed by default; set HEADLESS=true (or pass --headless) to run without a window
+    const headless = process.env.HEADLESS === 'true' || argv.headless === true || argv.headless === 'true';
+    const browser = await puppeteer.launch({ args: ['--no-sandbox', '--disable-setuid-sandbox'], headless });
     // Create a new page
     const page = await browser.newPage();
     // Goto wallhaven's login page

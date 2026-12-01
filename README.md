@@ -40,4 +40,6 @@ node index.js --search='space' \
                 --nsfw=false
 ```
 
+Requires Node 18 or newer (puppeteer 24). The browser opens a window by default; set `HEADLESS=true` (or pass `--headless`) to run without one.
+
 More options like sorting are coming soon.

@@ -20,9 +20,12 @@
     "dotenv": "^8.0.0",
     "http": "0.0.0",
     "image-download": "^1.4.0",
-    "puppeteer": "^1.19.0",
+    "puppeteer": "^24.43.1",
     "q": "^1.5.1",
     "request": "^2.88.0",
     "yargs": "^13.3.0"
+  },
+  "engines": {
+    "node": ">=18"
   }
 }
